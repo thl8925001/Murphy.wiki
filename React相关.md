@@ -3,4 +3,4 @@
 
 **props change:** componentWillReceiveProps => shouldComponentUpdate => componentWillUpdate => render => componentDidUpdate
 
-**state change：**shouldComponentUpdate => componentWillUpdate => render => componentDidUpdate
+**state change：** shouldComponentUpdate => componentWillUpdate => render => componentDidUpdate
